@@ -1,0 +1,154 @@
+*{
+  margin : 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #1A1A1D;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+h1 {
+  font-size: 64px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #C3073F;  
+  text-shadow: 0 0 8px #950740; 
+  margin-bottom: 25px;
+}
+
+
+.name {
+  width: 250px;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 6px;
+  background: #4E4E50;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #fff;
+}
+
+#start {
+  margin-top: 15px;
+}
+
+button {
+  cursor: pointer;
+  background: #C3073F;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 10px;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px #C3073F;
+}
+
+#err {
+  margin-top: 10px;
+  color: #ff4f4f;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+#category-section {
+  display: none;
+  text-align: center;
+  width: 80%;
+}
+
+.category {
+  width: 220px;
+  background: #950740;
+  padding: 12px;
+  margin: 10px auto;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .2s ease-in-out;
+  text-transform: capitalize;
+}
+
+.category:hover {
+  background: #C3073F;
+}
+
+#quiz-section {
+  display: none;
+  text-align: center;
+  width: 70%;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.option-btn {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  margin: 10px auto;
+  border-radius: 6px;
+  background: #4E4E50;
+  border: 2px solid transparent;
+  color: #fff;
+  font-size: 16px;
+}
+
+.option-btn:hover {
+  border: 2px solid #C3073F;
+}
+
+#next{
+  display:  block;
+  margin-left : 75%;
+  margin-top: 16px;
+}
+#result-section {
+  display: none;
+  text-align: center;
+}
+
+#winner {
+  font-size: 45px;
+  font-weight: bold;
+  color: #C3073F;
+}
+
+p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+#score {
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #C3073F;
+}
+
+#summary-section {
+    display: none;
+    text-align: center;
+}
+
+#playerName{
+  font-size : 15px;
+  padding-left: 10px;
+}
